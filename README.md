@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Kristen! 👋
 
-<!--
-**maykrist-23/maykrist-23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a student at the University of Michigan studying **User Experience Design** and **Computational Cognitive Science**. I like making information clear, accessible, and easy to use.
 
-Here are some ideas to get you started:
+### What I'm up to
+- 🔎 UX Research Intern at AImpower.org, recruiting participants for a speech recording study with people who stutter
+- 🚀 UX Designer with CLAWS, designing an AR interface for the NASA SUITS challenge
+- 📣 VP of Communications & Marketing for the School of Information Bachelor's Association
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Teaching
+Instructional Aide for SI 261 and SI 338 (Fall 2026), where I graded, gave feedback, and helped students practice HTML and CSS.
+
+### Skills
+**Code:** Python, C++, HTML/CSS
+
+**Web:** WordPress, Drupal
+
+**Design & research:** Figma, Canva, wireframing, user interviews, usability testing
+
+### Let's connect
+[LinkedIn](https://www.linkedin.com/in/kristen-mmay)
