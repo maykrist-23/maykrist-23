@@ -1,4 +1,4 @@
-# Hi, I'm Kristen! 👋
+## Hi, I'm Kristen! 👋
 
 I'm a student at the University of Michigan studying **User Experience Design** and **Computational Cognitive Science**. I like making information clear, accessible, and easy to use.
 
@@ -17,5 +17,5 @@ Instructional Aide for SI 261 and SI 338 (Fall 2026), where I graded, gave feedb
 
 **Design & research:** Figma, Canva, wireframing, user interviews, usability testing
 
-### Let's connect
+### Let's connect!
 [LinkedIn](https://www.linkedin.com/in/kristen-mmay)
