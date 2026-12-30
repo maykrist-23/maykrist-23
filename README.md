@@ -8,7 +8,7 @@ I'm a student at the University of Michigan studying **User Experience Design** 
 - 📣 VP of Communications & Marketing for the School of Information Bachelor's Association
 
 ### Teaching
-Instructional Aide for SI 261 and SI 338 (Fall 2026), where I graded, gave feedback, and helped students practice HTML and CSS.
+Instructional Aide for SI 261 and SI 338 (Fall 2026), where I graded assignments, gave feedback, and helped students practice HTML and CSS.
 
 ### Skills
 **Code:** Python, C++, HTML/CSS
